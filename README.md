@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Meriem
+# Hi there 👋, I'm Meryem
 
 ## 🚀 About Me
 I'm a junior IA and IOT dev based in Mohammedia.  
