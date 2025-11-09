@@ -19,7 +19,6 @@ Here are some of the technologies I work with:
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
 
-*(Add or remove badges as needed — get more from [shields.io](https://shields.io/))*
 
 ---
 
